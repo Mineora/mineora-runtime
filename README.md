@@ -1,8 +1,8 @@
 # Mineora Runtime
 
 Source of the Java runtime in the [Mineora Android app](https://play.google.com/store/apps/details?id=app.mineora):
-OpenJDK 25.0.4.1 modified by Mineora for Android ARM64. Mineora 1.2.6 (version code 28) to 1.3.1
-(version code 35) ship this runtime unchanged.
+OpenJDK 25.0.4.1 modified by Mineora for Android ARM64. Mineora 1.2.6 (version code 28) to 1.3.4
+(version code 38) ship this runtime unchanged.
 
 ## Source
 
